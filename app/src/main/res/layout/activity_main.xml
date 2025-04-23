@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- Caixa preta de texto (painel superior) -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:gravity="center"
+        android:text="Toque e segure para iniciar o escaneamento"
+        android:textColor="#FFFF00"
+        android:textSize="18sp"
+        android:background="#000000"
+        android:textStyle="bold" />
+
+    <!-- Botão de digital -->
+    <ImageButton
+        android:id="@+id/btnScanner"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/finger_print_photo"
+        android:contentDescription="Scanner de dedo"
+        android:scaleType="fitXY" />
+
+</RelativeLayout>
